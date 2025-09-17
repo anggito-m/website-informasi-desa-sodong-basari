@@ -1,6 +1,8 @@
 <h1 align="center">Selamat datang di Website Informasi Desa Sodong Basari! 👋</h1>
 
-![readme-image](https://user-images.githubusercontent.com/46939846/103254436-d5381f80-49b7-11eb-8c2b-99dc4c7de30b.png "OpenSID membantu penanggulangan COVID-19")
+<img width="1920" height="1080" alt="Screenshot (498)" src="https://github.com/user-attachments/assets/3b8f5997-4da2-464a-a3b5-0fa584bfaa02" />
+
+<img width="1920" height="1080" alt="Screenshot (499)" src="https://github.com/user-attachments/assets/8f8d0a85-e196-404b-86e0-397c0f59d06c" />
 
 ---
 
